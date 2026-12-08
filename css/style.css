@@ -1,0 +1,366 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #F8F3E9;
+    color: #493B2E;
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background-color: #F8F3E9;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-style: italic;
+    font-weight: 600;
+    color: #315B42;
+    text-decoration: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: #493B2E;
+    margin-left: 28px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #B78B36;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 520px;
+    background:
+        linear-gradient(rgba(25, 43, 32, 0.45),
+        rgba(25, 43, 32, 0.55)),
+        url('https://images.unsplash.com/photo-1516426122078-c23e76319801?w=1600')
+        center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.welcome, .section-label {
+    color: #C9A34D;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 54px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content > p:not(.welcome) {
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: #C49A45;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.hero-button:hover {
+    background-color: #A77D2E;
+}
+
+/* INTRODUCTION */
+
+.intro {
+    text-align: center;
+    padding: 75px 15%;
+}
+
+.intro h2, .destinations h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    color: #315B42;
+    margin-bottom: 20px;
+}
+
+.intro > p:last-child {
+    font-size: 14px;
+    line-height: 2;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* DESTINATION CARDS */
+
+.destinations {
+    padding: 55px 8% 85px;
+    text-align: center;
+    background-color: #EEE6D8;
+}
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.destination-card {
+    background-color: #F8F3E9;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.destination-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    color: #315B42;
+    padding: 18px 18px 8px;
+}
+
+.destination-card p {
+    font-size: 13px;
+    line-height: 1.7;
+    padding: 0 18px 22px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #315B42;
+    color: #F8F3E9;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h2 {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .destination-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .intro {
+        padding: 55px 8%;
+    }
+}
+
+
+/* DESTINATIONS PAGE */
+
+.page-banner {
+    text-align: center;
+    padding: 70px 10%;
+    background-color: #E9E0D1;
+}
+
+.page-banner h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 43px;
+    color: #315B42;
+    margin-bottom: 15px;
+}
+
+.page-banner > p:last-child {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.destination-list {
+    padding: 55px 9%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.destination-feature {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    margin-bottom: 65px;
+    width: 100%;
+}
+
+.destination-feature img {
+    display: block;
+    width: 48%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.destination-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.destination-info h2 {
+    font-family: 'Playfair Display', serif;
+    color: #315B42;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.destination-info p {
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.destination-info h3 {
+    font-family: 'Playfair Display', serif;
+    color: #A77D2E;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.destination-feature.reverse {
+    flex-direction: row-reverse;
+}
+
+@media (max-width: 768px) {
+    .destination-feature,
+    .destination-feature.reverse {
+        flex-direction: column;
+    }
+
+    .destination-feature img {
+        width: 100%;
+        height: 240px;
+    }
+
+    .page-banner h1 {
+        font-size: 34px;
+    }
+}
+
+
+/* THINGS TO DO PAGE */
+
+.activities-section {
+    padding: 60px 9%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    color: #315B42;
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.activities-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+}
+
+.activity-card {
+    background-color: #F5F0E8;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.activity-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.activity-info {
+    padding: 22px;
+}
+
+.activity-info h3 {
+    font-family: 'Playfair Display', serif;
+    color: #315B42;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.activity-info p {
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+@media (max-width: 768px) {
+    .activities-grid {
+        grid-template-columns: 1fr;
+    }
+}
